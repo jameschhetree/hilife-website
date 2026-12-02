@@ -1,7 +1,7 @@
 // HiLife PWA service worker — app shell + offline fallback. v1.
 // Caches the site shell so hilifeatl.com installs like an app and keeps
 // working offline. Booking data is never cached: /api/* always goes live.
-const CACHE = 'hilife-v2';
+const CACHE = 'hilife-v1';
 const PRECACHE = [
   '/',
  '/index.html',
