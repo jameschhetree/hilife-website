@@ -3,7 +3,8 @@
 // working offline. Booking data is never cached: /api/* always goes live.
 const CACHE = 'hilife-v1';
 const PRECACHE = [
-  '/', '/index.html',
+  '/',
+ '/index.html',
   '/style.css', '/app.js',
   '/service-rates.js?v=services-2',
   '/vendor/leaflet.css', '/vendor/leaflet.js',
