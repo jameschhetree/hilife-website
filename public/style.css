@@ -20,3 +20,6 @@
 .hero-photo{object-position:center 43%}
 @media(max-width:700px){.hero-photo{object-position:center 42%}}
 html,body{overflow-x:hidden;overflow-x:clip}
+
+/* Give italic glyphs room inside the gradient paint bounds (including Safari). */
+.hero h1 em{display:inline-block;padding-inline-end:.2em;max-width:100%;box-decoration-break:clone;-webkit-box-decoration-break:clone}
