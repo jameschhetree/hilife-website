@@ -1,7 +1,7 @@
 // HiLife PWA service worker — app shell + offline fallback. v1.
 // Caches the site shell so hilifeatl.com installs like an app and keeps
 // working offline. Booking data is never cached: /api/* always goes live.
-const CACHE = 'hilife-v9';
+const CACHE = 'hilife-v10';
 const PRECACHE = [
   '/',
  '/index.html',
@@ -11,7 +11,7 @@ const PRECACHE = [
   '/site.webmanifest?v=2',
   '/icon-192.png?v=2', '/icon-512.png?v=2',
   '/favicon.ico?v=2', '/favicon.svg?v=2', '/apple-touch-icon.png?v=2',
-  '/dashboard.html', '/dashboard.css?v=team-restore-1', '/dashboard.js?v=client-autofill-1', '/dashboard.webmanifest?v=2', '/theme-graffiti-v3.css?v=1', '/theme-graffiti-v3.js?v=1'
+  '/dashboard.html', '/dashboard.css?v=team-restore-1', '/dashboard.js?v=client-autofill-1', '/dashboard.webmanifest?v=2', '/theme-graffiti-v4.css?v=1', '/theme-graffiti-v4.js?v=1'
 ];
 
 self.addEventListener('install', (e) => {
